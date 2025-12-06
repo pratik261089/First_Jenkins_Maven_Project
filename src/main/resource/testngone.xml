@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name = "Sample suite">
+<test name = "sample test">
+<classes>
+<class name = "New_Project.First.opentest">
+</class>
+</classes>
+</test>
+</suite>
